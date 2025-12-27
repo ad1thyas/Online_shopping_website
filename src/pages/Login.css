@@ -1,0 +1,137 @@
+
+.login-page-layout {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 85vh ; 
+  background-color: #ffffff;
+  padding: 5px; 
+}
+
+
+.login-image-container {
+  flex: 1; 
+  max-width: 50%;
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;
+}
+
+.login-image-container img {
+  max-width: 100%; 
+  height: auto; 
+  display: block; 
+  border-radius: 8px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.form-container {
+  flex: 1; 
+  max-width: 400px; 
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.form-container h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.form-container p {
+  margin-bottom: 25px;
+  color: #666;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; 
+  margin-bottom: 20px;
+}
+
+.form-box input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box; 
+}
+
+.btn-primary {
+  background-color: #000000;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background-color: #1076e3;
+}
+
+.btn-google {
+  background-color: #ffffff;
+  color: #333;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.btn-google:hover {
+  background-color: #f0f0f0;
+}
+
+.btn-google img {
+  width: 24px;
+  height: 24px;
+}
+
+.form-footer {
+  margin-top: 20px;
+  color: #666;
+}
+
+.form-footer a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.form-footer a:hover {
+  color: #2bec45;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  .login-page-layout {
+    flex-direction: column; 
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .login-image-container {
+    max-width: 80%; 
+    justify-content: center; 
+  }
+
+  .form-container {
+    max-width: 100%; 
+    padding: 30px;
+  }
+}

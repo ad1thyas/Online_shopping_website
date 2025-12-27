@@ -1,0 +1,50 @@
+.form-container {
+  width: 400px;
+  margin: 50px auto;
+  text-align: left;
+}
+.form-container h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.form-box input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.btn-primary {
+  padding: 12px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background: #333;
+}
+.btn-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fff;
+}
+.form-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+.form-footer a {
+  color: #111;
+  font-weight: 500;
+}
